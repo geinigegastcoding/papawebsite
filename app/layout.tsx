@@ -25,9 +25,9 @@ const structuredData = {
       "@id": `${siteUrl}/#organization`,
       name: "Magis Data Intelligence",
       url: siteUrl,
-      email: "jgmagis@hotmail.com",
+      email: "contact@magisintel.nl",
       logo: `${siteUrl}/images/magis-mark.webp`,
-      image: `${siteUrl}/images/magis-signal-hero.webp`,
+      image: `${siteUrl}/images/gerhard-social-orange.jpg`,
       founder: { "@id": `${siteUrl}/#gerhard-magis` },
       areaServed: { "@type": "Country", name: "Nederland" },
       knowsAbout: [
@@ -42,7 +42,7 @@ const structuredData = {
       "@id": `${siteUrl}/#gerhard-magis`,
       name: "Gerhard Magis",
       honorificSuffix: "PhD",
-      jobTitle: "Senior Business Consultant en Data-analist",
+      jobTitle: "Zelfstandig data-analist en business consultant",
       worksFor: { "@id": `${siteUrl}/#organization` },
       url: `${siteUrl}/over-mij`,
       sameAs: ["https://nl.linkedin.com/in/gerhard-magis-phd-5222943"],
@@ -52,9 +52,9 @@ const structuredData = {
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: "Magis Data Intelligence | Van data naar richting",
+  title: "Gerhard Magis, PhD | Data-analist & business consultant",
   description:
-    "Senior data-analyse, managementinformatie en strategisch advies door Gerhard Magis, PhD. Voor beslissingen die helder onderbouwd moeten zijn.",
+    "Minder giswerk. Meer grip. Gerhard Magis helpt je met data-analyse, managementinformatie en onderbouwd beleidsadvies.",
   applicationName: "Magis Data Intelligence",
   authors: [{ name: "Gerhard Magis, PhD" }],
   creator: "Gerhard Magis, PhD",
@@ -64,24 +64,25 @@ export const metadata: Metadata = {
     type: "website",
     locale: "nl_NL",
     siteName: "Magis Data Intelligence",
-    title: "Magis Data Intelligence | Van data naar richting",
+    title: "Gerhard Magis, PhD | Data-analist & business consultant",
     description:
-      "Complexe data vertaald naar managementinformatie, scherpe inzichten en keuzes die u kunt uitleggen.",
+      "Minder giswerk. Meer grip. Gerhard Magis helpt je met data-analyse, managementinformatie en onderbouwd beleidsadvies.",
     url: "/",
     images: [
       {
-        url: "/images/magis-signal-hero.webp",
-        width: 1752,
-        height: 898,
-        alt: "Gerhard Magis werkt aan een data-analyse",
+        url: "/images/gerhard-social-orange.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Gerhard Magis, PhD. Minder giswerk. Meer grip.",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Magis Data Intelligence | Van data naar richting",
-    description: "Senior data-analyse en advies voor beter onderbouwde beslissingen.",
-    images: ["/images/magis-signal-hero.webp"],
+    title: "Gerhard Magis, PhD | Data-analist & business consultant",
+    description:
+      "Minder giswerk. Meer grip. Gerhard Magis helpt je met data-analyse, managementinformatie en onderbouwd beleidsadvies.",
+    images: ["/images/gerhard-social-orange.jpg"],
   },
   icons: { icon: { url: "/images/magis-mark.webp", type: "image/webp" } },
 };
